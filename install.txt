@@ -1,0 +1,63 @@
+AMANATSU MODS VERSION 1
+=======================
+
+WHAT YOU NEED FIRST
+- The game Amanatsu Location. Made and tested with version 1.0.3.
+- The HF Patch for Amanatsu Location (tested with v1.1). It is not in this zip. Install it first and start the
+  game once with it.
+
+
+THE EASY WAY
+1. Unpack this zip into any folder.
+2. Close the game.
+3. Double-click "Install.exe".
+4. Choose the folder of the game (AmanatsuLocation.exe is in it) and press Install.
+5. Start the game.
+
+Windows may say "Windows protected your PC", because the program is not signed. "More info" shows the button
+"Run anyway". If you would rather not do that, use the way below: it does exactly the same.
+
+Nothing is downloaded, everything is in this zip. Files that get replaced are saved first, in the folder
+"Amanatsu Mods backup" in the game folder. Your saves, cards and settings are not touched.
+
+
+BY HAND
+1. Close the game.
+2. Open the folder "files" from this zip.
+3. Copy everything in it into the folder of the game, so that "BepInEx" comes on top of "BepInEx".
+   When Windows asks, choose "Replace the files in the destination".
+4. Start the game.
+
+
+WHAT IS IN IT
+Amanatsu Walk          Walk through the places in first or third person, swim, sit and rest.
+Amanatsu Life          Women react to you, depending on how close you are. Do things together. Water gun duel,
+                       shell hunt, swimming race.
+Amanatsu Performance   More frames per second, faster loading, a clean picture in the distance.
+Amanatsu Mod Kit       Your own clothes, looks, bones, dialogues and scripts. With examples.
+Amanatsu MCP           Lets an AI app on your PC work with the running game.
+modding                The source code of all of it.
+
+
+KEYS
+F5    start and stop walking          V    first or third person
+E     do something together, pick up  Tab  free the mouse pointer
+R     refill the water gun            F10  Mod Kit
+F1    settings of all mods (Plugin settings)
+
+Everything else is explained in "Modding guide.html", which is in the game folder afterwards.
+
+
+GOOD TO KNOW
+- Amanatsu MCP opens a door for AI apps in the running game, only on your own PC and protected with a key that is
+  made on your PC. If you do not want it, delete the folder BepInEx\plugins\AmanatsuMcp.
+- Two of its tools (code_search and code_read) need a file with the code of the game. It is not in this zip,
+  because that code belongs to the maker of the game. All other tools work without it.
+- After an update of the game, start it once, close it and double-click "modding\check after update.cmd".
+
+
+TAKING IT OUT AGAIN
+Close the game and delete these in the game folder:
+- BepInEx\plugins\AmanatsuLife, AmanatsuWalk, AmanatsuPerformance, AmanatsuMcp and AmanatsuModKit
+- the folders mcp and modding, "Modding guide.html" and .mcp.json
+- the examples in mods and BepInEx\scripts (their names start with "Example" or "_off_Example")

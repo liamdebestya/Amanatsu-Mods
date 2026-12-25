@@ -1,0 +1,45 @@
+WHAT IS NEW
+
+2026-12-25: arms
+- Shoulders, sleeves and elbows keep their shape when your character sits, lies on a lounger or holds the water
+  gun, and when women wave or aim.
+
+Amanatsu Walk 1.2.0
+- You can swim. At the beach, walk into the sea. At the pool and at the cottage, click on the water: your
+  character climbs down the ladder. To get out, click on a ladder or on the ground beside the water.
+- You can talk to people from the water. Afterwards you are in the water again.
+- New settings (F1, Plugin settings, Amanatsu Walk): Swim, and the swimming speed.
+
+Amanatsu Life 1.0.0 (new, needs Amanatsu Walk)
+- Women notice you while you walk around. The closer you are, the more they do: glance, smile, wave, say
+  hello, or come over to you. Now and then two of them stand together and chat.
+- Look at a woman and press E. A small menu shows what you can do together: sit down, walk, swim or play.
+  Choose with the mouse or with the number in front of the line.
+- Three small games: a water gun duel, a shell hunt at the beach, and a swimming race at the pool and at the
+  beach. The game remembers your best results.
+- Now and then somebody loses something. Pick it up and bring it back. At the beach there are shells that you
+  can give away.
+- What you do together counts a little for Inclusiveness, Proactivity or Curiosity.
+- You can add lost things with a small list, and lines in the menu with a script. The guide shows how.
+- Every part can be switched off: F1, Plugin settings, Amanatsu Life.
+
+Amanatsu Performance 1.2.0
+- More frames per second for the same picture. Lights that do not reach a thing, things that are covered by
+  others, and the dark line around people who are far away no longer cost time.
+- The picture stays sharp in the distance: fewer pixels than your screen has are only drawn when the game
+  gets too slow. If you want more frames instead, switch off "Sharp picture before frame rate".
+
+Amanatsu Performance 1.2.1
+- If you use the uncensor mod, it now takes less time while you walk around. New setting: "Let the uncensor
+  mod rest".
+- The dark line around people is back at once when the view jumps, for example into a conversation.
+- A change of the resolution in the options of the game is no longer missed in some cases.
+- If one part of the mod fails, the other parts go on.
+
+Mod Kit
+- Clothes with changed materials take less time in every frame, above all when many people are there.
+- There is nothing new to see or to set.
+
+MCP server (only if you let an AI work in the game)
+- The tool "csharp" is repaired. It failed on some parts of the game that it could not read. Now it leaves
+  out only those parts, and if something still does not work, it gives the reason.
