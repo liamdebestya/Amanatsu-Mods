@@ -4,6 +4,14 @@ Mods for the game Amanatsu Location: walk around the places yourself, spend time
 
 **[Download version 1](../../releases/latest)** (take `Amanatsu.Mods.Version.1.zip`)
 
+## Trailer
+
+
+
+https://github.com/user-attachments/assets/f6fb9bc5-68f1-47ec-8887-66977879c02e
+
+Music: Shoreline by Roa Music, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
 ![Swimming in the sea](swim.jpg)
 
 ## What it has
