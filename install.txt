@@ -26,7 +26,42 @@ BY HAND
 2. Open the folder "files" from this zip.
 3. Copy everything in it into the folder of the game, so that "BepInEx" comes on top of "BepInEx".
    When Windows asks, choose "Replace the files in the destination".
-4. Start the game.
+4. Start the game.AMANATSU MODS VERSION 2
+=======================
+
+This is the owner's complete working copy, for a second PC. It holds mods and cards made by other authors and the
+notes of the project, so it is not meant for passing on.
+
+WHAT YOU NEED FIRST
+- The game Amanatsu Location (version 1.0.3) with the HF Patch (v1.1), started once. Version 1 of these mods may
+  be installed; it does not have to be.
+- About 10 GB of free space: 5 GB for the unpacked zip and 5 GB for the game folder.
+
+THE EASY WAY
+1. Unpack the whole zip into any folder. The program cannot run inside the zip.
+2. Close the game.
+3. Double-click "Install.exe", check the folder of the game, press Install.
+4. Start the game. The first start takes longer, because it reads all the new mods.
+If Windows says "Windows protected your PC": "More info" shows the button "Run anyway". The program is not signed.
+
+WHAT IT DOES
+- Files of version 1 are replaced by those of version 2. The old ones are saved first, in
+  "Amanatsu Mods backup\<date>" in the game folder, with a log of everything.
+- Other mods stay. A mod that is there twice (same file name, or same mod under another name) is replaced; the old
+  file goes into the backup too. A mod folder that is there twice gets "_off_" in front of its name.
+- Cards and outfits stay. A new card is only added when there is none with that name.
+- Saves and settings are not touched. Nothing is deleted and nothing is downloaded.
+
+BY HAND
+Copy everything in the folder "files" over the folder of the game and choose "Replace the files in the destination",
+but choose "Skip" for cards that are there already. The file .mcp.json for AI apps is not made this way.
+
+WORKING ON IT
+- Everything about the project is in "Amanatsu Mods Version 2" in the game folder: start with HANDOFF.md.
+- The sources are in "modding". Start the game once before the first build.
+- The add-on for Blender is "blender\amanatsu_character.zip".
+- A new zip with this installer: "python pack.py" in "Amanatsu Mods Version 2\installer".
+
 
 
 WHAT IS IN IT
@@ -61,3 +96,39 @@ Close the game and delete these in the game folder:
 - BepInEx\plugins\AmanatsuLife, AmanatsuWalk, AmanatsuPerformance, AmanatsuMcp and AmanatsuModKit
 - the folders mcp and modding, "Modding guide.html" and .mcp.json
 - the examples in mods and BepInEx\scripts (their names start with "Example" or "_off_Example")
+
+AMANATSU MODS VERSION 2
+=======================
+
+This is the owner's complete working copy, for a second PC. It holds mods and cards made by other authors and the
+notes of the project, so it is not meant for passing on.
+
+WHAT YOU NEED FIRST
+- The game Amanatsu Location (version 1.0.3) with the HF Patch (v1.1), started once. Version 1 of these mods may
+  be installed; it does not have to be.
+- About 10 GB of free space: 5 GB for the unpacked zip and 5 GB for the game folder.
+
+THE EASY WAY
+1. Unpack the whole zip into any folder. The program cannot run inside the zip.
+2. Close the game.
+3. Double-click "Install.exe", check the folder of the game, press Install.
+4. Start the game. The first start takes longer, because it reads all the new mods.
+If Windows says "Windows protected your PC": "More info" shows the button "Run anyway". The program is not signed.
+
+WHAT IT DOES
+- Files of version 1 are replaced by those of version 2. The old ones are saved first, in
+  "Amanatsu Mods backup\<date>" in the game folder, with a log of everything.
+- Other mods stay. A mod that is there twice (same file name, or same mod under another name) is replaced; the old
+  file goes into the backup too. A mod folder that is there twice gets "_off_" in front of its name.
+- Cards and outfits stay. A new card is only added when there is none with that name.
+- Saves and settings are not touched. Nothing is deleted and nothing is downloaded.
+
+BY HAND
+Copy everything in the folder "files" over the folder of the game and choose "Replace the files in the destination",
+but choose "Skip" for cards that are there already. The file .mcp.json for AI apps is not made this way.
+
+WORKING ON IT
+- Everything about the project is in "Amanatsu Mods Version 2" in the game folder: start with HANDOFF.md.
+- The sources are in "modding". Start the game once before the first build.
+- The add-on for Blender is "blender\amanatsu_character.zip".
+- A new zip with this installer: "python pack.py" in "Amanatsu Mods Version 2\installer".
