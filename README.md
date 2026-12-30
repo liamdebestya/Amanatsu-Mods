@@ -27,6 +27,22 @@ Music: Shoreline by Roa Music, [CC BY 3.0](https://creativecommons.org/licenses/
 - Find lost things and bring them back
 - Three mini games: water gun duel, shell hunt, swimming race
 
+**Koikatsu mods work in Amanatsu Location**
+- Put .zipmod files made for Koikatsu into the "mods" folder: clothes, shoes, hair, accessories and heads
+- They are fitted to the bodies and the look of this game. The mod files themselves are not changed
+- Accessories sit in the right place and follow the body, and skin and underwear no longer show through clothes
+
+**Koikatsu character cards**
+- F10 > Look > "Koikatsu card..."
+- The character gets the head, face, colours, hair, clothes and accessories of the card
+- The mods that the card uses have to be installed. A message tells you what is missing
+
+**Characters in Blender**
+- F10 > Blender > "Export for Blender" saves a character with the clothes you see
+- The included Blender add-on brings it in with bones for posing, expressions and the look of the game
+- Works with EEVEE and Cycles, tested with Blender 5.3.1
+
+
 **Performance**
 
 Measured on an RTX 3060 laptop at the same picture quality:
